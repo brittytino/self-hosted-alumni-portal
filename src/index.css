@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+    --background: 120 14% 96%;
+    --foreground: 160 29% 10%;
+    --card: 0 0% 100%;
+    --muted: 135 13% 92%;
+    --muted-foreground: 156 10% 35%;
+    --border: 139 12% 86%;
+    --input: 145 9% 55%;
+    --primary: 165 75% 24%;
+    --primary-foreground: 0 0% 100%;
+    --destructive: 8 68% 42%;
+    --marigold: 39 88% 58%;
+  }
+  .dark {
+    color-scheme: dark;
+    --background: 160 24% 7%;
+    --foreground: 146 18% 92%;
+    --card: 160 22% 11%;
+    --muted: 160 17% 16%;
+    --muted-foreground: 153 10% 66%;
+    --border: 160 16% 19%;
+    --input: 155 10% 42%;
+    --primary: 162 48% 58%;
+    --primary-foreground: 160 40% 7%;
+    --destructive: 8 82% 70%;
+    --marigold: 39 88% 62%;
+  }
+  * { @apply border-border; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { @apply bg-background font-sans text-foreground antialiased; }
+  h1, h2, h3 { @apply font-display tracking-tight; text-wrap: balance; }
+  :focus-visible { outline: 2px solid hsl(var(--primary)); outline-offset: 2px; }
+  ::selection { background: hsl(var(--primary) / 0.22); }
+  button, [role="button"], summary { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+}
+
+@layer components {
+  .control {
+    @apply w-full rounded-md border border-input bg-card px-3 py-2 text-base text-foreground transition-colors placeholder:text-muted-foreground hover:border-foreground/50 focus-visible:border-primary focus-visible:outline-offset-0 sm:text-[0.95rem];
+  }
+  .link { @apply font-medium text-primary underline decoration-primary/40 underline-offset-4 hover:decoration-primary; }
+  .prose-text { @apply max-w-[68ch] whitespace-pre-line leading-relaxed; overflow-wrap: anywhere; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+@media print {
+  .no-print { display: none !important; }
+  body { background: #fff; }
+}

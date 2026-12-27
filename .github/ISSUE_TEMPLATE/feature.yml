@@ -1,0 +1,6 @@
+name: Idea
+description: Suggest something the portal should do
+labels: [enhancement]
+body:
+  - { type: textarea, id: need, attributes: { label: "Who needs this, and what are they trying to do?" }, validations: { required: true } }
+  - { type: textarea, id: idea, attributes: { label: "What would help?" } }
