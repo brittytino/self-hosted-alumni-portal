@@ -61,7 +61,7 @@
     "esbuild": "^0.28.2",
     "eslint": "^9.39.5",
     "eslint-plugin-react-hooks": "^5.2.0",
-    "framer-motion": "^12.43.0",
+    "framer-motion": "^15.0.3",
     "globals": "^15.15.0",
     "lucide-react": "^0.462.0",
     "postcss": "^8.5.35",
