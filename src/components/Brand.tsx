@@ -22,5 +22,5 @@ export function ThemeButton() {
 }
 /** The licence asks that people using a running copy can get its source, so this link stays on every page. */
 export const SourceLink = ({ className }: { className?: string }) => (
-  <p className={cn("text-sm text-muted-foreground", className)}>Built on <a className="underline underline-offset-2 hover:text-foreground" href={SOURCE_URL} target="_blank" rel="noreferrer">Alumni Portal</a> by Tino Britty. Open source under AGPL-3.0.</p>
+  <p className={cn("text-sm text-muted-foreground", className)}>Built on <a className="underline underline-offset-2 hover:text-foreground" href={SOURCE_URL} target="_blank" rel="noreferrer">Alumni Portal</a> by <a className="underline underline-offset-2 hover:text-foreground" href="https://tinobritty.in">Tino Britty</a>. Open source under AGPL-3.0.</p>
 );
